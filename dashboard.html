@@ -3,85 +3,40 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dashboard - Platform Buku Kurikulum</title>
+    <title>Katalog Buku - SABUKU</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- Header Utama Sistem -->
-    <header>
-        <h1>Platform Barter & Donasi Buku Paket Kurikulum Sekolah Resmi</h1>
-        <p>Solusi Akses Buku Paket & LKS Gratis melalui Barter Lokal dan Donasi ke Sekolah Pelosok (3T)</p>
+
+    <header class="navbar">
+        <a href="index.html" class="logo"><span>SABUKU.</span></a>
+        <nav class="menu">
+            <a href="index.html">Home</a>
+            <a href="dashboard.html" class="active">Katalog Buku</a>
+            <a href="sekolah_binaan.html">Sekolah Binaan</a>
+            <a href="form_donasi.html">Mulai Donasi</a>
+        </nav>
     </header>
 
-    <!-- Navigasi Utama -->
-    <nav>
-        <a href="index.html">Beranda</a> | 
-        <a href="form_barter_donasi.html">Form Barter & Donasi</a> | 
-        <a href="dashboard.html">Dashboard & Katalog Buku</a>
-    </nav>
+    <div class="container">
+        <h2 class="section-title">Katalog Buku Tersedia</h2>
+        <p class="section-subtitle">Pilih buku yang ingin Anda donasikan atau lihat status distribusinya.</p>
 
-    <hr>
+        <!-- Filter Sederhana (Bisa dikembangkan dengan JS) -->
+        <div style="margin-bottom: 30px; text-align: center;">
+            <input type="text" id="search-buku" placeholder="Cari judul buku atau mata pelajaran..." style="padding: 12px; width: 100%; max-width: 400px; border-radius: 8px; border: 1px solid #ccc;">
+        </div>
 
-    <!-- Konten Utama (Dashboard & Tabel Data) -->
-    <main>
-        <section>
-            <h2>Katalog & Rekapitulasi Status Penyaluran Buku</h2>
-            <p>Daftar ketersediaan buku paket kurikulum resmi untuk pertukaran lokal dan status distribusi ke sekolah pelosok.</p>
+        <!-- Grid Card Buku -->
+        <div class="grid-buku" id="katalog-container">
+            <!-- Konten akan diisi oleh JavaScript -->
+        </div>
+    </div>
 
-            <table border="1" cellpadding="8" cellspacing="0">
-                <thead>
-                    <tr>
-                        <th>No</th>
-                        <th>Judul Buku & Mapel</th>
-                        <th>Jenjang/Kelas</th>
-                        <th>Jenis Layanan</th>
-                        <th>Lokasi Terkait / Sekolah Tujuan</th>
-                        <th>Status Transaksi</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>1</td>
-                        <td>Matematika Kurikulum Merdeka</td>
-                        <td>SMP / Kelas 7</td>
-                        <td>Barter Lokal</td>
-                        <td>Sidanegara (RT 02/RW 05)</td>
-                        <td>Tersedia (COD Lokal)</td>
-                    </tr>
-                    <tr>
-                        <td>2</td>
-                        <td>Buku Paket IPA Terpadu</td>
-                        <td>SD / Kelas 5</td>
-                        <td>Donasi 3T</td>
-                        <td>SDN 1 Supiori (Kab. Supiori, Papua)</td>
-                        <td>Proses Pengiriman Logistik</td>
-                    </tr>
-                    <tr>
-                        <td>3</td>
-                        <td>LKS Bahasa Indonesia</td>
-                        <td>SMA / Kelas 10</td>
-                        <td>Barter Lokal</td>
-                        <td>Donan (RT 01/RW 03)</td>
-                        <td>Selesai Dibarter</td>
-                    </tr>
-                    <tr>
-                        <td>4</td>
-                        <td>Modul Pembelajaran Tematik</td>
-                        <td>SD / Kelas 3</td>
-                        <td>Donasi 3T</td>
-                        <td>SD Filial Pelosok (Nusa Tenggara Timur)</td>
-                        <td>Tersalurkan & Diterima</td>
-                    </tr>
-                </tbody>
-            </table>
-        </section>
-    </main>
-
-    <hr>
-
-    <!-- Catatan Kaki (Footer) -->
     <footer>
-        <p>&copy; 2026 Kelompok 3 (TRPL 2A) - Platform Barter & Donasi Buku Paket Kurikulum Sekolah Resmi. Politeknik Negeri Cilacap.</p>
+        <p>&copy; 2026 SABUKU. Dibuat oleh Kelompok 3 (TRPL 2A).</p>
     </footer>
+
+    <script src="script.js"></script>
 </body>
-</html> 
+</html>
