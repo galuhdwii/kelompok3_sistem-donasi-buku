@@ -1,6 +1,6 @@
-# 📚 Platform Barter & Donasi Buku Paket Kurikulum Sekolah
+# 📚 Platform Donasi Buku Paket Kurikulum Sekolah
 
-Selamat datang di repositori resmi **Platform Barter & Donasi Buku Paket Kurikulum Sekolah**! 🎉
+Selamat datang di repositori resmi **Platform Donasi Buku Paket Kurikulum Sekolah**! 🎉
 
 Proyek web sederhana ini dirancang khusus untuk membantu orang tua murid menghemat biaya sekolah, sekaligus membuka akses buku pelajaran gratis bagi adik-adik kita di daerah pelosok (3T).
 
@@ -13,5 +13,15 @@ Setiap kali tahun ajaran baru dimulai, banyak orang tua merasa terbebani oleh ti
 Sementara itu, masih banyak sekolah dan murid di wilayah pelosok (3T) yang kekurangan buku cetak fisik serta sulit mengakses materi digital karena keterbatasan sinyal internet.
 
 **Hadirnya platform ini bertujuan untuk:**
-1. **Saling Bantu Antar-Tetangga (Barter Lokal):** Orang tua bisa saling menukarkan buku pelajaran bekas anak secara gratis di lingkungan RT/RW/Kelurahan terdekat tanpa biaya kirim.
-2. **Peduli Pendidikan Pelosok (Donasi 3T):** Membuka jalan bagi siapa saja yang ingin mendonasikan buku layak pakai ke sekolah-sekolah yang benar-benar membutuhkan.
+1. **Pusat Donasi Buku Terpusat:** Membuka akses mudah bagi siapa saja yang ingin menyumbangkan buku pelajaran layak pakai secara kolektif maupun individu.
+2. **Peduli Pendidikan Pelosok (3T):** Membantu mendistribusikan buku-buku donasi ke sekolah-sekolah atau komunitas belajar yang benar-benar membutuhkan.
+3. **Transparansi Penyaluran:** Menyediakan informasi status dan riwayat donasi yang jelas agar para donatur dapat memantau kontribusi mereka.
+
+## 👥 Tim Pengembang (Kelompok 3)
+
+Proyek ini dikembangkan secara kolaboratif oleh Tim Pengembang Sistem Informasi:
+* **Galuh Dwi Putra**
+* **Mukhamad Ferdiyanto**
+* **Nadya Shafa**
+* **Gilang Rinakit**
+* **Astri Yuli Andani**
